@@ -26,7 +26,7 @@ Then start a session and run `/vibe-coding-seo-geo:seo-geo-brief` before you bui
 
 ### Claude app (web and desktop)
 
-1. Download [`seo-geo-brief.zip`](downloads/seo-geo-brief.zip) and [`seo-geo-audit.zip`](downloads/seo-geo-audit.zip).
+1. Download [`seo-geo-brief.zip`](https://github.com/gitnat/vibe-coding-seo-geo-playbook/releases/latest/download/seo-geo-brief.zip) and [`seo-geo-audit.zip`](https://github.com/gitnat/vibe-coding-seo-geo-playbook/releases/latest/download/seo-geo-audit.zip).
 2. In Claude, go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**, and upload each ZIP.
 3. Skills need code execution, so check that it is turned on in your settings.
 
